@@ -8,3 +8,21 @@
 * [zipalign](https://developer.android.google.cn/studio/command-line/zipalign)
 * [apksigner](https://developer.android.google.cn/studio/command-line/apksigner)
 * [微信 6.6.7 for Android](http://dldir1.qq.com/weixin/android/weixin667android1320.apk)
+## 获取Dex文件
+&emsp;&emsp;Android Package (APK)文件就是一个Zip格式的压缩文件，直接使用unzip命令就可以解压缩，得到7个Dex文件。  
+```
+  unzip weixin667android1320.apk -d apkout
+```
+## 获取Smali文件
+&emsp;&emsp;使用baksmali命令分别将7个dex文件反汇编为Smali文件。  
+```
+  java -jar baksmali-2.2.4.jar d classes.dex classes
+  java -jar baksmali-2.2.4.jar d classes2.dex classes2  
+  java -jar baksmali-2.2.4.jar d classes3.dex classes3  
+  java -jar baksmali-2.2.4.jar d classes4.dex classes4  
+  java -jar baksmali-2.2.4.jar d classes5.dex classes5  
+  java -jar baksmali-2.2.4.jar d classes6.dex classes6  
+  java -jar baksmali-2.2.4.jar d classes7.dex classes7  
+```
+
+
