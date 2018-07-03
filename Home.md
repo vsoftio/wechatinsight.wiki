@@ -25,5 +25,9 @@
   java -jar baksmali-2.2.4.jar d classes6.dex classes6  
   java -jar baksmali-2.2.4.jar d classes7.dex classes7  
 ```
-
-
+## 使用JADX
+&emsp;&emsp;jadx是一款免费的Android反编译器，能够实现Dex到Java代码的反编译。同类型工具中较为出色的还有需付费使用的[JEB Decompiler](https://www.pnfsoftware.com/)。本文将使用jadx进行示例说明。
+```
+  cd /path/to/jadx-0.7.1/bin
+  JAVA_OPTS="-Xmx6G" ./jadx-gui /path/to/weixin667android1320.apk
+```
