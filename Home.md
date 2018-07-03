@@ -31,3 +31,4 @@
   cd /path/to/jadx-0.7.1/bin
   JAVA_OPTS="-Xmx6G" ./jadx-gui /path/to/weixin667android1320.apk
 ```
+![jadx_main](https://github.com/vsoftio/wechatinsight/wiki/jadx_main.png)
